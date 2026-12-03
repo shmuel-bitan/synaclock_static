@@ -102,6 +102,7 @@
     { "title": "histoire", "url": "./images/slide-00.jpg", "seconds": 5 },
     { "title": "Chabbat Hanouka · Vayéchev", "url": "./images/chabbat.jpg", "seconds": 5 },
     { "title": "Bâtisseurs", "url": "./images/slide-01.jpg", "seconds": 5 },
+    { "title": "Hanouka", "url": "./images/slide-04.png", "seconds": 5 },
     { "title": "Keteub", "url": "./images/slide-02.png", "seconds": 5 },
     { "title": "Location de salles", "url": "./images/slide-03.png", "seconds": 5 },
     { "title": "Cérémonie Mémorial Shoah SHJT", "url": "./images/slide-06.jpg", "seconds": 5 },
