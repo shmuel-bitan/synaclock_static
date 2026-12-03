@@ -3,71 +3,71 @@
   "city": "Neuilly-sur-Seine",
   "timezone": "Europe/Paris",
   "posterUrl": "./images/chabbat.jpg",
-  "halakha": "À l’approche de Hanouka, préparez la hanoukia et vérifiez que les veilleuses pourront brûler au moins une demi-heure après la tombée de la nuit.",
-  "halakhaSource": "Yalkut Yosef, Hilkhot Hanouka, simanim 671, 672 et 679; pratiques séfarades courantes.",
+  "halakha": "À Hanouka, les femmes ont l’usage de s’abstenir de certains travaux ménagers pendant que les veilleuses brûlent. Les pratiques varient selon les familles, notamment pour la cuisine.",
+  "halakhaSource": "Choul'han Aroukh, O.H. 670:1; Yalkut Yosef, Hilkhot Hanouka, p. 40; OU, Hilchot and Minhagei Chanukah According to the Sephardic Practice.",
   "zmanim": [
     {
-      "date": "2026-11-27",
-      "day": "Vendredi 27/11",
+      "date": "2026-12-04",
+      "day": "Vendredi 04/12",
       "items": [
-        { "label": "Netz", "time": "08:18" },
-        { "label": "Sof Shema · Gra", "time": "10:28" },
-        { "label": "Sof Tefila · Gra", "time": "11:11" },
-        { "label": "Plag HaMin'ha", "time": "16:05" },
-        { "label": "Chekia", "time": "16:59" },
-        { "label": "Tset · 7,083°", "time": "17:42" }
+        { "label": "Netz", "time": "08:27" },
+        { "label": "Sof Shema · Gra", "time": "10:34" },
+        { "label": "Sof Tefila · Gra", "time": "11:16" },
+        { "label": "Plag HaMin'ha", "time": "16:02" },
+        { "label": "Chekia", "time": "16:55" },
+        { "label": "Tset · 7,083°", "time": "17:39" }
       ]
     },
     {
-      "date": "2026-11-28",
-      "day": "Samedi 28/11",
+      "date": "2026-12-05",
+      "day": "Samedi 05/12",
       "items": [
-        { "label": "Netz", "time": "08:19" },
-        { "label": "Sof Shema · Gra", "time": "10:29" },
-        { "label": "Sof Tefila · Gra", "time": "11:12" },
-        { "label": "Plag HaMin'ha", "time": "16:04" },
-        { "label": "Chekia", "time": "16:58" },
-        { "label": "Tset · 7,083°", "time": "17:42" }
+        { "label": "Netz", "time": "08:28" },
+        { "label": "Sof Shema · Gra", "time": "10:35" },
+        { "label": "Sof Tefila · Gra", "time": "11:17" },
+        { "label": "Plag HaMin'ha", "time": "16:02" },
+        { "label": "Chekia", "time": "16:55" },
+        { "label": "Tset · 7,083°", "time": "17:39" }
       ]
     },
     {
-      "date": "2026-11-29",
-      "day": "Dimanche 29/11",
+      "date": "2026-12-06",
+      "day": "Dimanche 06/12",
       "items": [
-        { "label": "Netz", "time": "08:20" },
-        { "label": "Sof Shema · Gra", "time": "10:30" },
-        { "label": "Sof Tefila · Gra", "time": "11:13" },
-        { "label": "Plag HaMin'ha", "time": "16:04" },
-        { "label": "Chekia", "time": "16:58" },
-        { "label": "Tset · 7,083°", "time": "17:41" }
+        { "label": "Netz", "time": "08:29" },
+        { "label": "Sof Shema · Gra", "time": "10:35" },
+        { "label": "Sof Tefila · Gra", "time": "11:18" },
+        { "label": "Plag HaMin'ha", "time": "16:02" },
+        { "label": "Chekia", "time": "16:55" },
+        { "label": "Tset · 7,083°", "time": "17:39" }
       ]
     }
   ],
   "events": [
     {
-      "date": "2026-11-27",
-      "day": "Vendredi 27 novembre",
+      "date": "2026-12-04",
+      "day": "Vendredi 4 décembre",
       "items": [
-        {
-          "time": "16:46",
-          "name": "Entrée de Chabbat · bougies",
-          "note": ""
-        },
         {
           "time": "16:30",
           "name": "Min'ha",
           "note": "Bar Yohai · Échet 'Hayil · Chir Hachirim · Arvit"
+        },
+        {
+          "time": "16:37",
+          "name": "Entrée de Chabbat · bougies",
+          "note": "Allumer d’abord la 1re veilleuse de Hanouka, puis les bougies de Chabbat. Prévoir assez d’huile ou des bougies pour que les veilleuses brûlent au moins une demi-heure après la tombée de la nuit."
         }
       ]
     },
     {
-      "date": "2026-11-28",
-      "day": "Samedi 28 novembre",
+      "date": "2026-12-05",
+      "day": "Samedi 5 décembre",
       "items": [
         {
           "time": "09:00",
           "name": "Cha'harit (Hodou)",
-          "note": "Kiddouch à l’issue de l’office"
+          "note": "Kiddouch à l’issue de l’office, offert par Lise et Isaac Haïk à l’occasion de la brit milah de leur bébé"
         },
         {
           "time": "16:15",
@@ -77,27 +77,22 @@
         {
           "time": "16:45",
           "name": "Séouda Chelichit",
-          "note": "Cours du rav brahmi"
+          "note": "Cours de Halikhot Olam par Shmuel Bitan"
         },
         {
-          "time": "17:56",
-          "name": "Sortie de Chabbat",
-          "note": ""
-        },
-        {
-          "time": "17:56",
-          "name": "Arvit",
-          "note": ""
+          "time": "17:49",
+          "name": "Sortie de Chabbat · Arvit",
+          "note": "Faire Havdala avant l’allumage de la 2e veilleuse de Hanouka."
         }
       ]
     },
     {
-      "date": "2026-11-29",
-      "day": "Dimanche 29 novembre",
+      "date": "2026-12-06",
+      "day": "Dimanche 6 décembre",
       "items": [
         {
-          "time": "10:00",
-          "name": "Keteub",
+          "time": "17:25",
+          "name": "Allumage de la 3e veilleuse de Hanouka",
           "note": ""
         }
       ]
@@ -105,12 +100,10 @@
   ],
   "slides": [
     { "title": "histoire", "url": "./images/slide-00.jpg", "seconds": 5 },
-    { "title": "hannouka", "url": "./images/slide-04.jpg", "seconds": 5 },
-    { "title": "Chabbat", "url": "./images/chabbat.jpg", "seconds": 5 },
+    { "title": "Chabbat Hanouka · Vayéchev", "url": "./images/chabbat.jpg", "seconds": 5 },
     { "title": "Bâtisseurs", "url": "./images/slide-01.jpg", "seconds": 5 },
     { "title": "Keteub", "url": "./images/slide-02.png", "seconds": 5 },
     { "title": "Location de salles", "url": "./images/slide-03.png", "seconds": 5 },
-    { "title": "Affiche 2", "url": "./images/slide-05.png", "seconds": 5 },
     { "title": "Cérémonie Mémorial Shoah SHJT", "url": "./images/slide-06.jpg", "seconds": 5 },
     { "title": "histoire", "url": "./images/slide-07.jpg", "seconds": 5 },
     { "title": "livre", "url": "./images/slide-08.jpg", "seconds": 5 }
@@ -125,11 +118,27 @@
       "day": "Vendredi"
     },
     {
-      "titleHebrew": "שמן שידלק חצי שעה",
-      "titleFrench": "Prévoir assez d’huile ou de cire",
-      "hebrew": "יש להכין שמן או נרות שידלקו לפחות חצי שעה לאחר צאת הכוכבים. בערב שבת של חנוכה מדליקים נרות חנוכה לפני נרות שבת.",
-      "french": "Prépare assez d’huile ou des bougies pour que les lumières brûlent au moins une demi-heure après la tombée de la nuit. Un vendredi de Hanouka, on allume d’abord la hanoukia, puis les bougies de Chabbat.",
-      "source": "Yalkut Yosef, Hilkhot Hanouka, simanim 672 et 679",
+      "titleHebrew": "הדלקה בערב שבת",
+      "titleFrench": "Vendredi : Hanouka avant Chabbat",
+      "hebrew": "בערב שבת מדליקים תחילה נרות חנוכה ואחר כך נרות שבת. יש להכין שמן או נרות שידלקו לפחות חצי שעה לאחר צאת הכוכבים.",
+      "french": "Le vendredi, on allume d’abord la hanoukia, puis les bougies de Chabbat. Prévois assez d’huile ou des bougies pour que les veilleuses brûlent au moins une demi-heure après la tombée de la nuit.",
+      "source": "Yalkut Yosef, Hilkhot Hanouka, siman 679",
+      "day": "Vendredi"
+    },
+    {
+      "titleHebrew": "נשים נוהגות שלא לעשות מלאכה",
+      "titleFrench": "L’usage des femmes pendant l’allumage",
+      "hebrew": "נוהגות הנשים שלא לעשות מלאכה בעוד הנרות דולקים. המנהג מתייחס בעיקר לעבודות בית מסוימות, והפרטים משתנים בין המשפחות.",
+      "french": "Les femmes ont l’usage de s’abstenir de certains travaux pendant que les veilleuses brûlent, en particulier de travaux ménagers importants comme la lessive. Ce n’est pas une interdiction générale de toutes les activités; les usages concernant la cuisine varient selon les familles.",
+      "source": "Choul'han Aroukh, O.H. 670:1; Yalkut Yosef, Hilkhot Hanouka, p. 40; OU, Hilchot and Minhagei Chanukah According to the Sephardic Practice",
+      "day": "Tous les soirs"
+    },
+    {
+      "titleHebrew": "מוצאי שבת",
+      "titleFrench": "Samedi soir : Havdala avant Hanouka",
+      "hebrew": "במוצאי שבת מבדילים תחילה, ולאחר מכן מדליקים נרות חנוכה.",
+      "french": "Le samedi soir, on fait d’abord Havdala, puis on allume la hanoukia. Suis l’ordre pratiqué par la communauté pour les bénédictions.",
+      "source": "Yalkut Yosef, Hilkhot Hanouka; pratiques séfarades courantes",
       "day": "Samedi"
     },
     {
@@ -138,8 +147,8 @@
       "hebrew": "בלילה הראשון מברכים שלוש ברכות: להדליק נר חנוכה, שעשה נסים ושהחיינו. בשאר הלילות מברכים שתי ברכות: להדליק נר חנוכה ושעשה נסים.",
       "french": "La première nuit, on récite trois bénédictions : l’allumage, les miracles et Chéhé’héyanou. Les autres soirs, on récite les deux premières : l’allumage et les miracles.",
       "source": "Yalkut Yosef, Hilkhot Hanouka, siman 676",
-      "day": "Dimanche"
+      "day": "Vendredi"
     }
   ],
-  "zmanimSource": "Neuilly-sur-Seine, coordonnées GeoNames; calculs solaires Hebcal. Sof Shema, Sof Tefila et Plag selon le Gra; Tset à 7,083°. Heures arrondies à la minute. Source des zmanim : API Hebcal (licence CC BY 4.0). Horaires du programme conservés pour modification ultérieure."
+  "zmanimSource": "API Hebcal, Neuilly-sur-Seine (GeoNames 2990611), dates du 4 au 6 décembre 2026; calculs solaires arrondis à la minute. Sof Shema, Sof Tefila et Plag selon le Gra; Tset à 7,083°. Horaires des offices et d’entrée/sortie de Chabbat repris de l’affiche et du calendrier Hebcal. Licence Hebcal : CC BY 4.0."
 }
