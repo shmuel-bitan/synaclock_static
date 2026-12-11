@@ -189,46 +189,30 @@
     }
   ],
   "halakhot": [
-    {
-      "titleHebrew": "איסור שיחה בחזרת הש״ץ",
-      "titleFrench": "Ne pas parler pendant la répétition de la Amida",
-      "hebrew": "לא ישיח שיחת חולין בשעה שש״ץ חוזר התפלה, ואם שח הוא חוטא וגדול עונו מנשוא וגוערים בו.",
-      "french": "On ne doit pas tenir de conversation profane lorsque l’officiant répète la prière. Celui qui parle commet une faute ; sa faute est trop lourde à porter, et on le réprimande.",
-      "source": "Choul'han Aroukh, O.H. 124:7",
-      "day": "Tous les jours"
-    },
-    {
-      "titleHebrew": "כבוד בית הכנסת",
-      "titleFrench": "Respecter la sainteté de la synagogue",
-      "hebrew": "בתי כנסיות ובתי מדרשות אין נוהגין בהם קלות ראש כגון שחוק והתול ושיחה בטילה.",
-      "french": "Dans les synagogues et les maisons d’étude, on ne doit pas se comporter avec légèreté, notamment par des rires, des plaisanteries ou des conversations futiles.",
-      "source": "Choul'han Aroukh, OH. 151:1",
-      "day": "Tous les jours"
-    },
-    {
-      "titleHebrew": "עניית אמן בחזרת הש״ץ",
-      "titleFrench": "Écouter le Hazan et répondre Amen",
-      "hebrew": "כששליח ציבור חוזר התפלה הקהל יש להם לשתוק ולכוין לברכות שמברך החזן ולענות אמן.",
-      "french": "Lorsque l’officiant répète la prière, l’assemblée doit garder le silence, prêter attention aux bénédictions qu’il prononce et répondre Amen.",
-      "source": "Choul'han Aroukh, O.H. 124:4",
-      "day": "Tous les jours"
-    },
-    {
-      "titleHebrew": "קריאת התורה",
-      "titleFrench": "Le silence pendant la lecture de la Torah",
-      "hebrew": "כיון שהתחיל הקורא לקרות בספר תורה אסור לספר אפילו בדברי תורה.",
-      "french": "Dès que le lecteur commence à lire dans le Séfer Torah, il est interdit de converser, même au sujet de la Torah.",
-      "source": "Choul'han Aroukh, O.H. 146:2 (extrait)",
-      "day": "Tous les jours"
-    },
-    {
-      "titleHebrew": "כוונה בתפלה",
-      "titleFrench": "Prier avec concentration",
-      "hebrew": "המתפלל צריך שיכוין בלבו פירוש המלות שמוציא בשפתיו ויחשוב כאלו שכינה כנגדו.",
-      "french": "Celui qui prie doit se concentrer sur le sens des mots qu’il prononce et se représenter la Présence divine face à lui.",
-      "source": "Choul'han Aroukh, O.H. 98:1",
-      "day": "Tous les jours"
-    }
-  ],
+  {
+    "titleHebrew": "איסור דיבור בחזרת הש״ץ",
+    "titleFrench": "Interdiction de parler pendant la répétition de la Amida",
+    "hebrew": "לא ישיח שיחת חולין בשעה שש״ץ חוזר התפלה, ואם שח הוא חוטא וגדול עונו מנשוא וגוערים בו.",
+    "french": "Il est interdit de tenir une conversation profane pendant la répétition de la Amida par le Hazan. Celui qui parle commet une faute, sa faute est trop lourde à porter et on doit le réprimander.",
+    "source": "Choul'han Aroukh, Ora'h Haïm, 124:7",
+    "day": "Vendredi"
+  },
+  {
+    "titleHebrew": "קדושת בית הכנסת",
+    "titleFrench": "Le respect de la sainteté de la synagogue",
+    "hebrew": "בתי כנסיות ובתי מדרשות אין נוהגין בהם קלות ראש כגון שחוק והתול ושיחה בטילה.",
+    "french": "Dans les synagogues et les maisons d'étude, il est interdit de se comporter avec légèreté, notamment par des rires, des plaisanteries et des conversations futiles.",
+    "source": "Choul'han Aroukh, Ora'h Haïm, 151:1",
+    "day": "Samedi"
+  },
+  {
+    "titleHebrew": "כוונה בתפילה",
+    "titleFrench": "La concentration pendant la prière",
+    "hebrew": "המתפלל צריך שיכוין בלבו פירוש המלות שמוציא בשפתיו ויחשוב כאלו שכינה כנגדו.",
+    "french": "Celui qui prie doit se concentrer sur le sens des mots qu'il prononce et se représenter la Présence divine face à lui.",
+    "source": "Choul'han Aroukh, Ora'h Haïm, 98:1",
+    "day": "Dimanche"
+  }
+],
   "zmanimSource": "Calcul astronomique Swiss Ephemeris, Neuilly-sur-Seine (48,8846° N, 2,26965° E), du 11 au 13 décembre 2026, arrondi à la minute. Lever et coucher du soleil : altitude solaire −0,833° ; Sof Shema, Sof Tefila et Plag selon le Gra ; Tset à 7,083°. Horaires indicatifs, à confirmer selon le calendrier communautaire. Entrée et sortie de Chabbat : Hebcal (GeoNames 2990611, 18 min avant le coucher du soleil et Havdala à 8,5°), licence CC BY 4.0. Horaires des offices reconduits à la demande de la communauté."
 }
