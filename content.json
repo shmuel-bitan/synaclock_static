@@ -1,218 +1,211 @@
 {
-  "synagogue": "C.F.J.T. · Synagogue Rebbi Nathan Borgel",
-  "city": "Neuilly-sur-Seine",
-  "timezone": "Europe/Paris",
-  "posterUrl": "./images/chabbat.jpg",
-  "halakha": "On ne doit pas tenir de conversation profane lorsque l’officiant répète la prière. Celui qui parle commet une faute ; sa faute est trop lourde à porter, et on le réprimande.",
-  "halakhaSource": "Choul'han Aroukh, O.H. 124:7",
-  "zmanim": [
-    {
-      "date": "2026-12-11",
-      "day": "Vendredi 11/12",
-      "items": [
-        {
-          "label": "Netz",
-          "time": "08:34"
-        },
-        {
-          "label": "Sof Shema · Gra",
-          "time": "10:39"
-        },
-        {
-          "label": "Sof Tefila · Gra",
-          "time": "11:21"
-        },
-        {
-          "label": "Plag HaMin'ha",
-          "time": "16:02"
-        },
-        {
-          "label": "Chekia",
-          "time": "16:54"
-        },
-        {
-          "label": "Tset · 7,083°",
-          "time": "17:38"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "day": "Samedi 12/12",
-      "items": [
-        {
-          "label": "Netz",
-          "time": "08:35"
-        },
-        {
-          "label": "Sof Shema · Gra",
-          "time": "10:40"
-        },
-        {
-          "label": "Sof Tefila · Gra",
-          "time": "11:21"
-        },
-        {
-          "label": "Plag HaMin'ha",
-          "time": "16:02"
-        },
-        {
-          "label": "Chekia",
-          "time": "16:54"
-        },
-        {
-          "label": "Tset · 7,083°",
-          "time": "17:38"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "day": "Dimanche 13/12",
-      "items": [
-        {
-          "label": "Netz",
-          "time": "08:36"
-        },
-        {
-          "label": "Sof Shema · Gra",
-          "time": "10:41"
-        },
-        {
-          "label": "Sof Tefila · Gra",
-          "time": "11:22"
-        },
-        {
-          "label": "Plag HaMin'ha",
-          "time": "16:02"
-        },
-        {
-          "label": "Chekia",
-          "time": "16:54"
-        },
-        {
-          "label": "Tset · 7,083°",
-          "time": "17:39"
-        }
-      ]
-    }
-  ],
-  "events": [
-    {
-      "date": "2026-12-11",
-      "day": "Vendredi 11 décembre",
-      "items": [
-        {
-          "time": "16:30",
-          "name": "Min'ha",
-          "note": "Bar Yohai · Échet 'Hayil · Chir Hachirim · Arvit"
-        },
-        {
-          "time": "16:35",
-          "name": "Entrée de Chabbat · bougies",
-          "note": "Allumer les 8 veilleuses de Hanouka avant les bougies de Chabbat. Prévoir une durée de combustion d’au moins une demi-heure après la tombée de la nuit."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "day": "Samedi 12 décembre",
-      "items": [
-        {
-          "time": "09:00",
-          "name": "Cha'harit (Hodou)",
-          "note": "Parachat Mikets · 8e jour de Hanouka"
-        },
-        {
-          "time": "16:15",
-          "name": "Min'ha",
-          "note": ""
-        },
-        {
-          "time": "16:45",
-          "name": "Séouda Chelichit",
-          "note": ""
-        },
-        {
-          "time": "17:48",
-          "name": "Sortie de Chabbat",
-          "note": "Havdala"
-        },
-        {
-          "time": "17:49",
-          "name": "Arvit",
-          "note": ""
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "day": "Dimanche 13 décembre",
-      "items": []
-    }
-  ],
-  "slides": [
-    {
-      "title": "histoire",
-      "url": "./images/slide-00.jpg",
-      "seconds": 5
-    },
-    {
-      "title": "Chabbat Mikets",
-      "url": "./images/chabbat.jpg",
-      "seconds": 5
-    },
-    {
-      "title": "Bâtisseurs",
-      "url": "./images/slide-01.jpg",
-      "seconds": 5
-    },
-    {
-      "title": "Keteub",
-      "url": "./images/slide-02.png",
-      "seconds": 5
-    },
-    {
-      "title": "Location de salles",
-      "url": "./images/slide-03.png",
-      "seconds": 5
-    },
-    {
-      "title": "histoire",
-      "url": "./images/slide-07.jpg",
-      "seconds": 5
-    },
-    {
-      "title": "livre",
-      "url": "./images/slide-08.jpg",
-      "seconds": 5
-    }
-  ],
-  "halakhot": [
-  {
-    "titleHebrew": "איסור דיבור בחזרת הש״ץ",
-    "titleFrench": "Interdiction de parler pendant la répétition de la Amida",
-    "hebrew": "לא ישיח שיחת חולין בשעה שש״ץ חוזר התפלה, ואם שח הוא חוטא וגדול עונו מנשוא וגוערים בו.",
-    "french": "Il est interdit de tenir une conversation profane pendant la répétition de la Amida par le Hazan. Celui qui parle commet une faute, sa faute est trop lourde à porter et on doit le réprimander.",
-    "source": "Choul'han Aroukh, Ora'h Haïm, 124:7",
-    "day": "Vendredi"
-  },
-  {
-    "titleHebrew": "קדושת בית הכנסת",
-    "titleFrench": "Le respect de la sainteté de la synagogue",
-    "hebrew": "בתי כנסיות ובתי מדרשות אין נוהגין בהם קלות ראש כגון שחוק והתול ושיחה בטילה.",
-    "french": "Dans les synagogues et les maisons d'étude, il est interdit de se comporter avec légèreté, notamment par des rires, des plaisanteries et des conversations futiles.",
-    "source": "Choul'han Aroukh, Ora'h Haïm, 151:1",
-    "day": "Samedi"
-  },
-  {
-    "titleHebrew": "כוונה בתפילה",
-    "titleFrench": "La concentration pendant la prière",
-    "hebrew": "המתפלל צריך שיכוין בלבו פירוש המלות שמוציא בשפתיו ויחשוב כאלו שכינה כנגדו.",
-    "french": "Celui qui prie doit se concentrer sur le sens des mots qu'il prononce et se représenter la Présence divine face à lui.",
-    "source": "Choul'han Aroukh, Ora'h Haïm, 98:1",
-    "day": "Dimanche"
-  }
-],
-  "zmanimSource": "Calcul astronomique Swiss Ephemeris, Neuilly-sur-Seine (48,8846° N, 2,26965° E), du 11 au 13 décembre 2026, arrondi à la minute. Lever et coucher du soleil : altitude solaire −0,833° ; Sof Shema, Sof Tefila et Plag selon le Gra ; Tset à 7,083°. Horaires indicatifs, à confirmer selon le calendrier communautaire. Entrée et sortie de Chabbat : Hebcal (GeoNames 2990611, 18 min avant le coucher du soleil et Havdala à 8,5°), licence CC BY 4.0. Horaires des offices reconduits à la demande de la communauté."
+    "synagogue":  "C.F.J.T. · Synagogue Rebbi Nathan Borgel",
+    "city":  "Neuilly-sur-Seine",
+    "timezone":  "Europe/Paris",
+    "posterUrl":  "./images/chabbat-2026-12-18.jpg",
+    "halakha":  "Il convient de faire tous ses efforts pour prier à la synagogue avec la communauté.",
+    "halakhaSource":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 90:9",
+    "zmanim":  [
+                   {
+                       "date":  "2026-12-18",
+                       "day":  "Vendredi 18 décembre",
+                       "items":  [
+                                     {
+                                         "time":  "16:55",
+                                         "label":  "Chekia"
+                                     },
+                                     {
+                                         "time":  "17:40",
+                                         "label":  "Tset Hakokhavim"
+                                     },
+                                     {
+                                         "time":  "16:36",
+                                         "label":  "Entrée de Chabbat"
+                                     },
+                                     {
+                                         "time":  "16:03",
+                                         "label":  "Plag Hamin\u0027ha"
+                                     },
+                                     {
+                                         "time":  "08:40",
+                                         "label":  "Netz Ha\u0027Hama"
+                                     },
+                                     {
+                                         "time":  "10:44",
+                                         "label":  "Sof Zman Chéma"
+                                     },
+                                     {
+                                         "time":  "11:25",
+                                         "label":  "Sof Zman Téfila"
+                                     }
+                                 ]
+                   },
+                   {
+                       "date":  "2026-12-19",
+                       "day":  "Samedi 19 décembre",
+                       "items":  [
+                                     {
+                                         "time":  "16:55",
+                                         "label":  "Chekia"
+                                     },
+                                     {
+                                         "time":  "17:40",
+                                         "label":  "Tset Hakokhavim"
+                                     },
+                                     {
+                                         "time":  "17:50",
+                                         "label":  "Sortie de Chabbat"
+                                     },
+                                     {
+                                         "time":  "16:04",
+                                         "label":  "Plag Hamin\u0027ha"
+                                     },
+                                     {
+                                         "time":  "08:41",
+                                         "label":  "Netz Ha\u0027Hama"
+                                     },
+                                     {
+                                         "time":  "10:44",
+                                         "label":  "Sof Zman Chéma"
+                                     },
+                                     {
+                                         "time":  "11:25",
+                                         "label":  "Sof Zman Téfila"
+                                     }
+                                 ]
+                   },
+                   {
+                       "date":  "2026-12-20",
+                       "day":  "Dimanche 20 décembre",
+                       "items":  [
+                                     {
+                                         "time":  "16:04",
+                                         "label":  "Plag Hamin\u0027ha"
+                                     },
+                                     {
+                                         "time":  "16:56",
+                                         "label":  "Chekia"
+                                     },
+                                     {
+                                         "time":  "17:41",
+                                         "label":  "Tset Hakokhavim"
+                                     },
+                                     {
+                                         "time":  "08:41",
+                                         "label":  "Netz Ha\u0027Hama"
+                                     },
+                                     {
+                                         "time":  "10:45",
+                                         "label":  "Sof Zman Chéma"
+                                     },
+                                     {
+                                         "time":  "11:26",
+                                         "label":  "Sof Zman Téfila"
+                                     }
+                                 ]
+                   }
+               ],
+    "events":  [
+                   {
+                       "date":  "2026-12-18",
+                       "day":  "Vendredi 18 décembre",
+                       "items":  [
+                                     {
+                                         "time":  "16:30",
+                                         "name":  "Min\u0027ha",
+                                         "note":  "Bar Yohaï, Echet Hayil, Chir Hachirim et Arvit. En présence du rabbin Jacky Brami."
+                                     }
+                                 ]
+                   },
+                   {
+                       "date":  "2026-12-19",
+                       "day":  "Samedi 19 décembre",
+                       "items":  [
+                                     {
+                                         "time":  "09:00",
+                                         "name":  "Cha\u0027harit (Hodou)",
+                                         "note":  "Kiddouch offert par Ilan et Sandra ACHOUR et Ilan SCIALOM."
+                                     },
+                                     {
+                                         "time":  "16:15",
+                                         "name":  "Min\u0027ha",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "time":  "16:45",
+                                         "name":  "Séouda Chlichit",
+                                         "note":  ""
+                                     },
+                                     {
+                                         "time":  "17:50",
+                                         "name":  "Arvit",
+                                         "note":  "Sortie de Chabbat"
+                                     }
+                                 ]
+                   }
+               ],
+    "slides":  [
+                   {
+                       "title":  "histoire",
+                       "url":  "./images/slide-00.jpg",
+                       "seconds":  5
+                   },
+                   {
+                       "title":  "Chabbat Wayigach",
+                       "url":  "./images/chabbat-2026-12-18.jpg",
+                       "seconds":  5
+                   },
+                   {
+                       "title":  "Les Bâtisseurs du CFJT",
+                       "url":  "./images/batisseurs-2026-12-18.jpg",
+                       "seconds":  5
+                   },
+                   {
+                       "title":  "Keteub",
+                       "url":  "./images/slide-02.png",
+                       "seconds":  5
+                   },
+                   {
+                       "title":  "Location de salles",
+                       "url":  "./images/slide-03.png",
+                       "seconds":  5
+                   },
+                   {
+                       "title":  "histoire",
+                       "url":  "./images/slide-07.jpg",
+                       "seconds":  5
+                   },
+                   {
+                       "title":  "livre",
+                       "url":  "./images/slide-08.jpg",
+                       "seconds":  5
+                   }
+               ],
+    "halakhot":  [
+                     {
+                         "titleFrench":  "La prière avec le Minyan",
+                         "titleHebrew":  "תפילה בציבור",
+                         "hebrew":  "ישתדל אדם להתפלל בבית הכנסת עם הציבור.",
+                         "source":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 90:9",
+                         "french":  "Il convient de faire tous ses efforts pour prier à la synagogue avec la communauté.",
+                         "day":  "Vendredi"
+                     },
+                     {
+                         "titleFrench":  "La position des pieds",
+                         "titleHebrew":  "עמידה בתפילה",
+                         "hebrew":  "בשעת תפילת העמידה יכוון רגליו זו אצל זו, כאילו הן רגל אחת.",
+                         "source":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 95:1",
+                         "french":  "Pendant la Amida, on place les pieds ensemble, à l\u0027image des anges.",
+                         "day":  "Samedi"
+                     },
+                     {
+                         "titleFrench":  "La concentration dans la Téfila",
+                         "titleHebrew":  "כוונה בתפילה",
+                         "hebrew":  "יכוון פירוש המילים שמוציא מפיו ויחשוב כאילו שכינה כנגדו.",
+                         "source":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 98:1",
+                         "french":  "Pendant la Amida, il faut comprendre les paroles prononcées et avoir conscience que l\u0027on se tient devant Hachem.",
+                         "day":  "Dimanche"
+                     }
+                 ],
+    "zmanimSource":  "Hebcal.com - Neuilly-sur-Seine - Gra - Tset 7,083°"
 }
