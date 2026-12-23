@@ -1,211 +1,203 @@
 {
-    "synagogue":  "C.F.J.T. · Synagogue Rebbi Nathan Borgel",
-    "city":  "Neuilly-sur-Seine",
-    "timezone":  "Europe/Paris",
-    "posterUrl":  "./images/chabbat-2026-12-18.jpg",
-    "halakha":  "Il convient de faire tous ses efforts pour prier à la synagogue avec la communauté.",
-    "halakhaSource":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 90:9",
-    "zmanim":  [
-                   {
-                       "date":  "2026-12-18",
-                       "day":  "Vendredi 18 décembre",
-                       "items":  [
-                                     {
-                                         "time":  "16:55",
-                                         "label":  "Chekia"
-                                     },
-                                     {
-                                         "time":  "17:40",
-                                         "label":  "Tset Hakokhavim"
-                                     },
-                                     {
-                                         "time":  "16:36",
-                                         "label":  "Entrée de Chabbat"
-                                     },
-                                     {
-                                         "time":  "16:03",
-                                         "label":  "Plag Hamin\u0027ha"
-                                     },
-                                     {
-                                         "time":  "08:40",
-                                         "label":  "Netz Ha\u0027Hama"
-                                     },
-                                     {
-                                         "time":  "10:44",
-                                         "label":  "Sof Zman Chéma"
-                                     },
-                                     {
-                                         "time":  "11:25",
-                                         "label":  "Sof Zman Téfila"
-                                     }
-                                 ]
-                   },
-                   {
-                       "date":  "2026-12-19",
-                       "day":  "Samedi 19 décembre",
-                       "items":  [
-                                     {
-                                         "time":  "16:55",
-                                         "label":  "Chekia"
-                                     },
-                                     {
-                                         "time":  "17:40",
-                                         "label":  "Tset Hakokhavim"
-                                     },
-                                     {
-                                         "time":  "17:50",
-                                         "label":  "Sortie de Chabbat"
-                                     },
-                                     {
-                                         "time":  "16:04",
-                                         "label":  "Plag Hamin\u0027ha"
-                                     },
-                                     {
-                                         "time":  "08:41",
-                                         "label":  "Netz Ha\u0027Hama"
-                                     },
-                                     {
-                                         "time":  "10:44",
-                                         "label":  "Sof Zman Chéma"
-                                     },
-                                     {
-                                         "time":  "11:25",
-                                         "label":  "Sof Zman Téfila"
-                                     }
-                                 ]
-                   },
-                   {
-                       "date":  "2026-12-20",
-                       "day":  "Dimanche 20 décembre",
-                       "items":  [
-                                     {
-                                         "time":  "16:04",
-                                         "label":  "Plag Hamin\u0027ha"
-                                     },
-                                     {
-                                         "time":  "16:56",
-                                         "label":  "Chekia"
-                                     },
-                                     {
-                                         "time":  "17:41",
-                                         "label":  "Tset Hakokhavim"
-                                     },
-                                     {
-                                         "time":  "08:41",
-                                         "label":  "Netz Ha\u0027Hama"
-                                     },
-                                     {
-                                         "time":  "10:45",
-                                         "label":  "Sof Zman Chéma"
-                                     },
-                                     {
-                                         "time":  "11:26",
-                                         "label":  "Sof Zman Téfila"
-                                     }
-                                 ]
-                   }
-               ],
-    "events":  [
-                   {
-                       "date":  "2026-12-18",
-                       "day":  "Vendredi 18 décembre",
-                       "items":  [
-                                     {
-                                         "time":  "16:30",
-                                         "name":  "Min\u0027ha",
-                                         "note":  "Bar Yohaï, Echet Hayil, Chir Hachirim et Arvit. En présence du rabbin Jacky Brami."
-                                     }
-                                 ]
-                   },
-                   {
-                       "date":  "2026-12-19",
-                       "day":  "Samedi 19 décembre",
-                       "items":  [
-                                     {
-                                         "time":  "09:00",
-                                         "name":  "Cha\u0027harit (Hodou)",
-                                         "note":  "Kiddouch offert par Ilan et Sandra ACHOUR et Ilan SCIALOM."
-                                     },
-                                     {
-                                         "time":  "16:15",
-                                         "name":  "Min\u0027ha",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "time":  "16:45",
-                                         "name":  "Séouda Chlichit",
-                                         "note":  ""
-                                     },
-                                     {
-                                         "time":  "17:50",
-                                         "name":  "Arvit",
-                                         "note":  "Sortie de Chabbat"
-                                     }
-                                 ]
-                   }
-               ],
-    "slides":  [
-                   {
-                       "title":  "histoire",
-                       "url":  "./images/slide-00.jpg",
-                       "seconds":  5
-                   },
-                   {
-                       "title":  "Chabbat Wayigach",
-                       "url":  "./images/chabbat-2026-12-18.jpg",
-                       "seconds":  5
-                   },
-                   {
-                       "title":  "Les Bâtisseurs du CFJT",
-                       "url":  "./images/batisseurs-2026-12-18.jpg",
-                       "seconds":  5
-                   },
-                   {
-                       "title":  "Keteub",
-                       "url":  "./images/slide-02.png",
-                       "seconds":  5
-                   },
-                   {
-                       "title":  "Location de salles",
-                       "url":  "./images/slide-03.png",
-                       "seconds":  5
-                   },
-                   {
-                       "title":  "histoire",
-                       "url":  "./images/slide-07.jpg",
-                       "seconds":  5
-                   },
-                   {
-                       "title":  "livre",
-                       "url":  "./images/slide-08.jpg",
-                       "seconds":  5
-                   }
-               ],
-    "halakhot":  [
-                     {
-                         "titleFrench":  "La prière avec le Minyan",
-                         "titleHebrew":  "תפילה בציבור",
-                         "hebrew":  "ישתדל אדם להתפלל בבית הכנסת עם הציבור.",
-                         "source":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 90:9",
-                         "french":  "Il convient de faire tous ses efforts pour prier à la synagogue avec la communauté.",
-                         "day":  "Vendredi"
-                     },
-                     {
-                         "titleFrench":  "La position des pieds",
-                         "titleHebrew":  "עמידה בתפילה",
-                         "hebrew":  "בשעת תפילת העמידה יכוון רגליו זו אצל זו, כאילו הן רגל אחת.",
-                         "source":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 95:1",
-                         "french":  "Pendant la Amida, on place les pieds ensemble, à l\u0027image des anges.",
-                         "day":  "Samedi"
-                     },
-                     {
-                         "titleFrench":  "La concentration dans la Téfila",
-                         "titleHebrew":  "כוונה בתפילה",
-                         "hebrew":  "יכוון פירוש המילים שמוציא מפיו ויחשוב כאילו שכינה כנגדו.",
-                         "source":  "Choul\u0027han Aroukh, Ora\u0027h \u0027Haïm 98:1",
-                         "french":  "Pendant la Amida, il faut comprendre les paroles prononcées et avoir conscience que l\u0027on se tient devant Hachem.",
-                         "day":  "Dimanche"
-                     }
-                 ],
-    "zmanimSource":  "Hebcal.com - Neuilly-sur-Seine - Gra - Tset 7,083°"
+    "synagogue": "C.F.J.T. · Synagogue Rebbi Nathan Borgel",
+    "city": "Neuilly-sur-Seine",
+    "timezone": "Europe/Paris",
+    "posterUrl": "./images/chabbat-2026-12-25.jpg",
+    "halakha": "En rentrant chez soi le vendredi soir, on s’empresse de faire le Kiddouch et de prendre le repas de Chabbat.",
+    "halakhaSource": "Choul’han Aroukh, Ora’h ’Haïm 271:1",
+    "zmanim": [
+        {
+            "date": "2026-12-25",
+            "day": "Vendredi 25 décembre",
+            "items": [
+                {
+                    "time": "08:43",
+                    "label": "Netz Ha'Hama"
+                },
+                {
+                    "time": "10:47",
+                    "label": "Sof Zman Chéma"
+                },
+                {
+                    "time": "11:28",
+                    "label": "Sof Zman Téfila"
+                },
+                {
+                    "time": "16:07",
+                    "label": "Plag Hamin'ha"
+                },
+                {
+                    "time": "16:59",
+                    "label": "Chekia"
+                },
+                {
+                    "time": "17:43",
+                    "label": "Tset Hakokhavim"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-26",
+            "day": "Samedi 26 décembre",
+            "items": [
+                {
+                    "time": "08:44",
+                    "label": "Netz Ha'Hama"
+                },
+                {
+                    "time": "10:48",
+                    "label": "Sof Zman Chéma"
+                },
+                {
+                    "time": "11:29",
+                    "label": "Sof Zman Téfila"
+                },
+                {
+                    "time": "16:08",
+                    "label": "Plag Hamin'ha"
+                },
+                {
+                    "time": "16:59",
+                    "label": "Chekia"
+                },
+                {
+                    "time": "17:44",
+                    "label": "Tset Hakokhavim"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-27",
+            "day": "Dimanche 27 décembre",
+            "items": [
+                {
+                    "time": "08:44",
+                    "label": "Netz Ha'Hama"
+                },
+                {
+                    "time": "10:48",
+                    "label": "Sof Zman Chéma"
+                },
+                {
+                    "time": "11:29",
+                    "label": "Sof Zman Téfila"
+                },
+                {
+                    "time": "16:08",
+                    "label": "Plag Hamin'ha"
+                },
+                {
+                    "time": "17:00",
+                    "label": "Chekia"
+                },
+                {
+                    "time": "17:45",
+                    "label": "Tset Hakokhavim"
+                }
+            ]
+        }
+    ],
+    "events": [
+        {
+            "date": "2026-12-25",
+            "day": "Vendredi 25 décembre",
+            "items": [
+                {
+                    "time": "16:30",
+                    "name": "Min'ha",
+                    "note": "Bar Yohaï, Echet Hayil, Chir Hachirim et Arvit."
+                }
+            ]
+        },
+        {
+            "date": "2026-12-26",
+            "day": "Samedi 26 décembre",
+            "items": [
+                {
+                    "time": "09:00",
+                    "name": "Cha'harit (Hodou)",
+                    "note": "Bar-mitsva de Raphaël — Mazal Tov !"
+                },
+                {
+                    "time": "16:15",
+                    "name": "Min'ha",
+                    "note": ""
+                },
+                {
+                    "time": "16:45",
+                    "name": "Séouda Chlichit",
+                    "note": ""
+                },
+                {
+                    "time": "17:54",
+                    "name": "Arvit",
+                    "note": "Sortie de Chabbat"
+                }
+            ]
+        }
+    ],
+    "slides": [
+        {
+            "title": "histoire",
+            "url": "./images/slide-00.jpg",
+            "seconds": 5
+        },
+        {
+            "title": "Chabbat Vaye’hi — Bar-mitsva de Raphaël",
+            "url": "./images/chabbat-2026-12-25.jpg",
+            "seconds": 5
+        },
+        {
+            "title": "Les Bâtisseurs du CFJT",
+            "url": "./images/batisseurs-2026-12-18.jpg",
+            "seconds": 5
+        },
+        {
+            "title": "Keteub",
+            "url": "./images/slide-02.png",
+            "seconds": 5
+        },
+        {
+            "title": "Location de salles",
+            "url": "./images/slide-03.png",
+            "seconds": 5
+        },
+        {
+            "title": "histoire",
+            "url": "./images/slide-07.jpg",
+            "seconds": 5
+        },
+        {
+            "title": "livre",
+            "url": "./images/slide-08.jpg",
+            "seconds": 5
+        }
+    ],
+    "halakhot": [
+        {
+            "titleFrench": "Le Kiddouch du vendredi soir",
+            "titleHebrew": "קידוש ליל שבת",
+            "hebrew": "כשישוב לביתו בליל שבת, יזדרז לקדש ולאכול את סעודת השבת.",
+            "source": "Choul’han Aroukh, Ora’h ’Haïm 271:1",
+            "french": "En rentrant chez soi le vendredi soir, on s’empresse de faire le Kiddouch et de prendre le repas de Chabbat.",
+            "day": "Vendredi"
+        },
+        {
+            "titleFrench": "Les deux pains de Chabbat",
+            "titleHebrew": "לחם משנה",
+            "hebrew": "בשבת מברכים המוציא על שתי כיכרות לחם שלמות.",
+            "source": "Choul’han Aroukh, Ora’h ’Haïm 274:1",
+            "french": "Lors des repas de Chabbat, on récite Hamotsi sur deux pains entiers, en souvenir de la double portion de manne.",
+            "day": "Samedi"
+        },
+        {
+            "titleFrench": "Le respect de la synagogue",
+            "titleHebrew": "קדושת בית הכנסת",
+            "hebrew": "אין נוהגים קלות ראש בבית הכנסת, כגון שחוק ושיחה בטלה.",
+            "source": "Choul’han Aroukh, Ora’h ’Haïm 151:1",
+            "french": "Il convient de respecter la sainteté de la synagogue en évitant les plaisanteries et les conversations futiles.",
+            "day": "Dimanche"
+        }
+    ],
+    "zmanimSource": "Hebcal.com - Neuilly-sur-Seine - Gra - Tset 7,083°"
 }

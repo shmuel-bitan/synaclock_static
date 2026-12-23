@@ -60,7 +60,7 @@
   <div class="slide" id="slide"><img id="slideImage" alt=""></div>
   <div class="progress-track" aria-label="Progression de l’affichage"><div class="progress-fill" id="progressFill"></div></div>
   <script>
-    let zone='Europe/Paris',slides=[],slideIndex=0,cycleTimer=null,progressFrame=0;
+    let zone='Europe/Paris',slides=[],slideIndex=0,cycleTimer=null,progressFrame=0,currentData=null,dailyDate='';
     const $=s=>document.querySelector(s);
     const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     function hebrewDayNumber(value){
@@ -70,7 +70,7 @@
       let letters=n===15?'טו':n===16?'טז':tens[Math.floor(n/10)]+ones[n%10];
       return letters.length===1?letters+'׳':letters.slice(0,-1)+'״'+letters.slice(-1);
     }
-    function tick(){const n=new Date();$('#clock').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:zone,hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(n);const hf=new Intl.DateTimeFormat('he-IL-u-ca-hebrew',{timeZone:zone,day:'numeric',month:'long',year:'numeric'});$('#hebrew').textContent=hf.formatToParts(n).map(p=>p.type==='day'?hebrewDayNumber(p.value):p.value).join('');$('#civil').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:zone,weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(n)}
+    function tick(){const n=new Date();$('#clock').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:zone,hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(n);const hf=new Intl.DateTimeFormat('he-IL-u-ca-hebrew',{timeZone:zone,day:'numeric',month:'long',year:'numeric'});$('#hebrew').textContent=hf.formatToParts(n).map(p=>p.type==='day'?hebrewDayNumber(p.value):p.value).join('');$('#civil').textContent=new Intl.DateTimeFormat('fr-FR',{timeZone:zone,weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(n);if(currentData)renderDaily(currentData,n)}
     function startProgress(seconds){cancelAnimationFrame(progressFrame);const bar=$('#progressFill');bar.style.transition='none';bar.style.width='0%';if(!seconds)return;const start=performance.now(),duration=seconds*1000;function step(now){const p=Math.min(1,(now-start)/duration);bar.style.width=(p*100)+'%';if(p<1)progressFrame=requestAnimationFrame(step)}progressFrame=requestAnimationFrame(step)}
     function scheduleMain(){clearTimeout(cycleTimer);$('#slide').classList.remove('on');startProgress(10);if(slides.length)cycleTimer=setTimeout(showSlide,10000)}
     function showSlide(){
@@ -82,15 +82,23 @@
       img.alt=x.title||'Affiche';img.src=x.url;
       if(img.complete&&img.naturalWidth)img.onload();
     }
+    function renderDaily(d,n){
+      const iso=new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).format(n);
+      if(iso===dailyDate)return;
+      dailyDate=iso;
+      const days=(d.zmanim||[]).slice().sort((a,b)=>a.date.localeCompare(b.date));
+      const selected=days.find(day=>day.date>=iso)||days[days.length-1];
+      const weekday=selected?new Intl.DateTimeFormat('fr-FR',{weekday:'long',timeZone:'UTC'}).format(new Date(selected.date+'T12:00:00Z')):'vendredi';
+      const halakhot=(d.halakhot||[]).filter(h=>(h.day||'').toLowerCase()===weekday);
+      $('#halakhot').innerHTML=halakhot.map(h=>`<div class="halakha-item"><div class="halakha-title">${esc(h.titleHebrew)} · ${esc(h.titleFrench)}</div><div class="halakha-he">${esc(h.hebrew)}</div><div class="halakha-fr">${esc(h.french)}</div><div class="source">${esc(h.source||'')}</div></div>`).join('')||'À compléter dans content.json.';
+      $('#zmanim').innerHTML=selected?`<div class="z-day"><div style="text-align:center;font-size:12px;font-weight:700;color:var(--blue);margin-bottom:3px">${esc(selected.day)}</div><div class="z-items">${(selected.items||[]).map(z=>`<div class="z"><span>${esc(z.label)}</span><b>${esc(z.time)}</b></div>`).join('')}</div></div>`:'';
+    }
     function render(d){
       zone=d.timezone||'Europe/Paris';tick();
       const posterSource=d.posterUrl||(typeof d.poster==='string'?d.poster:(d.poster?.url||d.poster?.src))||d.posterImage||'';
       if(posterSource){const img=document.createElement('img');img.className='poster';img.src=new URL(posterSource,document.baseURI).href;img.alt='Affiche de Chabbat';img.onerror=()=>{$('#posterCard').innerHTML='<div class=\"empty-poster\">Affiche introuvable.<br>Vérifie le chemin <b>posterUrl</b> dans <b>content.json</b>.</div>'};$('#posterCard').replaceChildren(img)}
       $('#events').innerHTML=(d.events||[]).map(day=>`<div class="day">${esc(day.day)}</div>${(day.items||[]).map(e=>`<div class="event"><span class="time">${esc(e.time||'')}</span><span class="name">${esc(e.name)}</span>${e.note?`<span class="note">${esc(e.note)}</span>`:''}</div>`).join('')}`).join('')||'<div class="empty-poster">Programme à compléter dans content.json.</div>';
-      const fridayHalakhot=(d.halakhot||[]).filter(h=>/vendredi/i.test(h.day||''));
-      $('#halakhot').innerHTML=fridayHalakhot.map(h=>`<div class="halakha-item"><div class="halakha-title">${esc(h.titleHebrew)} · ${esc(h.titleFrench)}</div><div class="halakha-he">${esc(h.hebrew)}</div><div class="halakha-fr">${esc(h.french)}</div><div class="source">${esc(h.source||'')}</div></div>`).join('')||'À compléter dans content.json.';
-      const friday=(d.zmanim||[]).find(day=>{const date=new Date(day.date+'T00:00:00Z');return date.getUTCDay()===5})||(d.zmanim||[])[0];
-      $('#zmanim').innerHTML=friday?`<div class="z-day"><div class="z-items">${(friday.items||[]).map(z=>`<div class="z"><span>${esc(z.label)}</span><b>${esc(z.time)}</b></div>`).join('')}</div></div>`:'';
+      currentData=d;dailyDate='';renderDaily(d,new Date());
       slides=(d.slides||[]).filter(x=>x.url);scheduleMain();
     }
     tick();setInterval(tick,1000);
