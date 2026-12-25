@@ -162,6 +162,11 @@
             "url": "./images/slide-03.png",
             "seconds": 5
         },
+         {
+            "title": "mazal",
+            "url": "./images/mazal.jpg",
+            "seconds": 5
+        },
         {
             "title": "histoire",
             "url": "./images/slide-07.jpg",
